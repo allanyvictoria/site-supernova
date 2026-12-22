@@ -2,17 +2,23 @@
 // quando o projeto pertencer à Supernova e seu estágio estiver confirmado.
 export const projects = [
   {
-    slug: 'cardapio-digital', title: 'Cardápio digital', category: 'Web', status: 'real',
-    headline: 'Cardápio digital para negócios gastronômicos.',
-    description: 'Uma experiência digital para apresentar produtos e facilitar a consulta ao cardápio pelo celular.',
-    detail: 'Um projeto em desenvolvimento, pensado para restaurantes que desejam apresentar seus produtos digitalmente e organizar o cardápio com praticidade.',
-    tags: ['Web', 'Mobile-first', 'Gestão'], visual: 'menu',
-    features: [
-      ['Catálogo de produtos', 'Organizar pratos, bebidas, preços e informações em categorias.'],
-      ['Experiência mobile', 'Facilitar a navegação pelo cardápio em diferentes tamanhos de tela.'],
-      ['Gerenciamento', 'Permitir a atualização das informações do cardápio pelo estabelecimento.']
-    ]
-  },
+  slug: 'cardapio-digital',
+  title: 'Cardápio digital',
+  category: 'Web',
+  status: 'real',
+  liveUrl: "https://supernova-cardapio-digital.pages.dev/",
+  headline: 'Cardápio digital para negócios gastronômicos.',
+  description: 'Uma plataforma para apresentar produtos, facilitar a consulta ao cardápio e aproximar clientes do estabelecimento.',
+  detail: 'Projeto desenvolvido pela Supernova para o Café e Grill, com uma experiência digital responsiva que permite aos clientes explorar o cardápio e realizar pedidos.',
+  tags: ['Web', 'Mobile-first', 'Gestão'],
+  visual: 'menu',
+  features: [
+    ['Catálogo de produtos', 'Organização de pratos, bebidas, preços e informações em categorias.'],
+    ['Experiência mobile', 'Navegação responsiva para diferentes tamanhos de tela.'],
+    ['Pedidos pelo WhatsApp', 'Integração para encaminhar os pedidos dos clientes diretamente ao WhatsApp.'],
+    ['Gerenciamento', 'Área administrativa para atualizar produtos e informações do cardápio.']
+  ]
+},
   {
     slug: 'gestao-comercial', title: 'Sistema de gestão comercial', category: 'Sistemas', status: 'demo',
     headline: 'Uma visão completa da operação.',
