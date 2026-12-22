@@ -1,2 +1,42 @@
+
 import React from "react";
-export function MenuPreview(){return (<div className="project-visual" aria-label="Demonstração ilustrativa de uma interface de cardápio digital"><div className="project-orbit"></div><div className="desktop-mock"><div className="desktop-browser"><span></span><span></span><span></span><div>Cardápio digital</div></div><div className="mock-app"><aside><b>cardápio.</b><span className="mock-active">Visão geral</span><span>Produtos</span><span>Categorias</span><span>Configurações</span></aside><div className="mock-content"><small>GERENCIAMENTO</small><h4>Seu cardápio</h4><div className="mock-toolbar"><div>Todos os produtos</div><div>+ Novo</div></div><div className="mock-products"><div><i className="food food-1"></i><b>Hambúrguer da casa</b><small>Categoria · Lanches</small></div><div><i className="food food-2"></i><b>Café especial</b><small>Categoria · Bebidas</small></div><div><i className="food food-3"></i><b>Salada fresca</b><small>Categoria · Refeições</small></div></div></div></div></div><div className="phone-mock"><div className="phone-inner"><div className="phone-nav"><b>cardápio.</b><span>☰</span></div><div className="phone-hero"><small>EXPLORE</small><b>O melhor<br/>para você.</b></div><div className="phone-list"><b>Mais pedidos</b><div><i className="food food-1"></i><span>Hambúrguer da casa<small>Lanches</small></span></div><div><i className="food food-2"></i><span>Café especial<small>Bebidas</small></span></div><div><i className="food food-3"></i><span>Salada fresca<small>Refeições</small></span></div></div></div></div><span className="mock-caption">CONCEITO VISUAL ILUSTRATIVO</span></div>);}
+
+export function MenuPreview() {
+  return (
+    <div
+      className="project-visual"
+      aria-label="Demonstração ilustrativa de uma interface de cardápio digital"
+    >
+      <div className="project-orbit"></div>
+
+      <div className="desktop-mock">
+        <div className="desktop-browser">
+            <span></span>
+            <span></span>
+            <span></span>
+            <div>Café e Grill</div>
+        </div>
+
+        <img
+            className="menu-screenshot menu-screenshot-desktop"
+            src="/assets/projetos/cardapio/painel.png"
+            alt="Página inicial do site Café e Grill"
+        />
+    </div>
+
+      <div className="phone-mock">
+            <div className="phone-inner">
+                <img
+                className="menu-screenshot menu-screenshot-mobile"
+                src="/assets/projetos/cardapio/mobile.jpeg"
+                alt="Página inicial do site Café e Grill em um celular"
+                />
+            </div>
+        </div>
+
+      <span className="mock-caption">
+       SITE EM FUNCIONAMENTO
+      </span>
+    </div>
+  );
+}
